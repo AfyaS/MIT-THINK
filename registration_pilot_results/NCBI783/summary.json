@@ -1,0 +1,30 @@
+{
+  "sample": "NCBI783",
+  "seed": 42,
+  "roi_bounds_he_pixels": [
+    3650.1679077237554,
+    10950.503723171267,
+    4380.2014892685065,
+    11680.537304716017
+  ],
+  "roi_selection": "seeded random among CellViT grid tiles with 100\u2013500 centroids",
+  "eligible_roi_tiles": 503,
+  "pixel_size_um": 0.27396,
+  "max_centroid_distance_um": 4.0,
+  "min_iou": 0.3,
+  "matching_algorithm": "greedy descending IoU, then distance, then row index",
+  "cellvit_total_file_rows": 119826,
+  "xenium_total_file_rows": 142272,
+  "cellvit_invalid_or_nonpolygon_rows": 521,
+  "xenium_invalid_or_nonpolygon_rows": 84,
+  "cellvit_nuclei_core_roi": 126,
+  "xenium_nuclei_core_roi": 158,
+  "cellvit_matched_core_roi": 117,
+  "xenium_matched_core_roi": 119,
+  "cellvit_match_fraction_core_roi": 0.9285714285714286,
+  "xenium_match_fraction_core_roi": 0.7531645569620253,
+  "candidate_pairs_padded_roi_passing_thresholds": 130,
+  "median_iou_matched_cellvit_core": 0.7271954371842518,
+  "median_centroid_distance_um_matched_cellvit_core": 0.5313636444385034,
+  "interpretation": "One selected ROI; agreement between two segmentations, not independent registration accuracy or whole-slide coverage. Medians are conditional on accepted matches."
+}
