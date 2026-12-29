@@ -1,0 +1,30 @@
+{
+  "sample": "TENX199",
+  "seed": 42,
+  "roi_bounds_he_pixels": [
+    2919.0475147959223,
+    15324.999452678592,
+    3648.809393494903,
+    16054.761331377573
+  ],
+  "roi_selection": "seeded random among CellViT grid tiles with 100\u2013500 centroids",
+  "eligible_roi_tiles": 422,
+  "pixel_size_um": 0.274062,
+  "max_centroid_distance_um": 4.0,
+  "min_iou": 0.3,
+  "matching_algorithm": "greedy descending IoU, then distance, then row index",
+  "cellvit_total_file_rows": 83180,
+  "xenium_total_file_rows": 149384,
+  "cellvit_invalid_or_nonpolygon_rows": 1598,
+  "xenium_invalid_or_nonpolygon_rows": 2508,
+  "cellvit_nuclei_core_roi": 218,
+  "xenium_nuclei_core_roi": 397,
+  "cellvit_matched_core_roi": 190,
+  "xenium_matched_core_roi": 188,
+  "cellvit_match_fraction_core_roi": 0.8715596330275229,
+  "xenium_match_fraction_core_roi": 0.473551637279597,
+  "candidate_pairs_padded_roi_passing_thresholds": 210,
+  "median_iou_matched_cellvit_core": 0.6140476480376207,
+  "median_centroid_distance_um_matched_cellvit_core": 1.2238136728586726,
+  "interpretation": "One selected ROI; agreement between two segmentations, not independent registration accuracy or whole-slide coverage. Medians are conditional on accepted matches."
+}
